@@ -1,0 +1,27 @@
+[{
+  "_id": {
+    "$oid": "68af925b8aa0722b1a6c47ba"
+  },
+  "categoria": "pelicula de terror",
+  "titulo": "el conjuro",
+  "duracion": 60,
+  "año de estreno": 2025
+},
+{
+  "_id": {
+    "$oid": "68af99c18aa0722b1a6c47bd"
+  },
+  "categoria": "pelicula de accion",
+  "titulo": "rambo",
+  "duraccion": 120,
+  "año_de_lanzamiento": 1986
+},
+{
+  "_id": {
+    "$oid": "68af9aaf8aa0722b1a6c47bf"
+  },
+  "categoria": "pelicula animada",
+  "titulo": "ton y jerry",
+  "duracion": 45,
+  "año de estreno": 1945
+}]
